@@ -21,11 +21,3 @@ For example, we currently think of intelligence as a phenomenon that is localisa
 But there is a way in which we are special, something that sets us apart from non-human animals; namely our capacity for language. This serves as the basis of our power. We can cooperate in large groups because of language and as a result our intelligence is of a general kind because of this ability. This strongly suggests to me that intelligence should not be exclusively thought of as an individual phenomenon but can also be usefully thought of as a group-level phenomenon. So too can we usefully think of stupidity as both a group-level as well as an individual level phenomenon.
 
 I think it's clear to many that the current incentive structures that dominate in our social world would not be associated with any measure of the group that would score highly in intelligence. We have this claim repeated again and again that markets are the most efficient integrators of information, i.e. human preferences that we have yet discovered in the social world, and yet it is clear that this is not in reality what is happening, however plausible it may sound in theory.
-
-
-
-
-
-Write whatever you want here. Markdown works normally —
-**bold**, *italic*, [links](https://example.com), headers
-with `#`, lists, code blocks, all of it.
